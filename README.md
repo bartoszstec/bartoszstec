@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/bartosz-stec-17a9b4340/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/bartoszstec"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://youtu.be/0HRh3Uo4MiY"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 </p>
@@ -105,6 +106,6 @@ Feature importance + PCA visualizations explain predictions and clusters.
   </picture>
 </p>
 
-<p align="center"><i>🤝 Open to collaborations, project ideas, and tech discussions. Let's connect!</i></p>
+<p align="center"><i>🤝 Open to collaborations, project ideas, and tech discussions. <a href="https://www.linkedin.com/in/bartosz-stec-17a9b4340/">Let's connect on LinkedIn!</a></i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
