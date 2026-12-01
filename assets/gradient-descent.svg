@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs>
+<linearGradient id="lc" x1="0" x2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#36BCF7"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#8b949e;font-size:13px}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 8s ease-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1200}15%,100%{stroke-dashoffset:0}}
+</style>
+<rect width="900" height="260" rx="12" fill="#0d1117"/>
+<text x="24" y="30" fill="#36BCF7" font-size="14">&gt; optimizer.step()  # minimizing loss</text>
+<path class="draw" d="M60,60 C160,60 190,200 280,170 C340,150 370,110 430,130 C520,160 560,225 650,225 C740,225 790,110 840,60" fill="none" stroke="url(#lc)" stroke-width="3"/>
+<text x="650" y="252" text-anchor="middle" fill="#3fb950" font-size="11">global minimum</text>
+<text x="290" y="200" text-anchor="middle" font-size="11">local minimum</text>
+<circle r="9" fill="#36BCF7" filter="url(#glow)">
+<animateMotion dur="8s" repeatCount="indefinite" path="M60,60 C160,60 190,200 280,170 C340,150 370,110 430,130 C520,160 560,225 650,225 C740,225 790,110 840,60" keyPoints="0;0;0.253;0.21;0.253;0.419;0.77;0.69;0.717;0.717" keyTimes="0;0.15;0.32;0.40;0.47;0.60;0.75;0.82;0.88;1" calcMode="spline" keySplines="0 0 1 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;0 0 1 1"/>
+</circle>
+</svg>

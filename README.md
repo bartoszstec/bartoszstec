@@ -15,6 +15,10 @@
   <a href="https://youtu.be/0HRh3Uo4MiY"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 </p>
 
+<p align="center">
+  <img src="./assets/neural-network.svg" width="100%" alt="Animated neural network forward pass"/>
+</p>
+
 ---
 
 ### 🧠 About me
@@ -95,6 +99,10 @@ Feature importance + PCA visualizations explain predictions and clusters.
 > An adaptive data-chunking heuristic built on SHAP explanation stability.
 
 ---
+
+<p align="center">
+  <img src="./assets/gradient-descent.svg" width="100%" alt="Animated gradient descent finding the global minimum"/>
+</p>
 
 <p align="center"><i>🤝 Open to collaborations, project ideas, and tech discussions. <a href="https://www.linkedin.com/in/bartosz-stec-17a9b4340/">Let's connect on LinkedIn!</a></i></p>
 
