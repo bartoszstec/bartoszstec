@@ -96,16 +96,6 @@ Feature importance + PCA visualizations explain predictions and clusters.
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bartoszstec/bartoszstec/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bartoszstec/bartoszstec/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/bartoszstec/bartoszstec/output/github-snake.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
-
 <p align="center"><i>🤝 Open to collaborations, project ideas, and tech discussions. <a href="https://www.linkedin.com/in/bartosz-stec-17a9b4340/">Let's connect on LinkedIn!</a></i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
